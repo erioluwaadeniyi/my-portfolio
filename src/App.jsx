@@ -78,7 +78,7 @@ const technologies = [
   {name:'Python',slug:'python',color:'3776AB',group:'Languages'},
   {name:'PHP',slug:'php',color:'777BB4',group:'Languages',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg'},
   {name:'HTML5',slug:'html5',color:'E34F26',group:'Frontend & Styling'},
-  {name:'CSS3',slug:'css3',color:'1572B6',group:'Frontend & Styling',logo:'https://cdn.simpleicons.org/css3/1572B6'},
+  {name:'CSS3',slug:'css3',color:'1572B6',group:'Frontend & Styling',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg',fallback:'https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg'},
   {name:'React',slug:'react',color:'61DAFB',group:'Frontend & Styling'},
   {name:'Bootstrap',slug:'bootstrap',color:'7952B3',group:'Frontend & Styling',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg'},
   {name:'React Native',slug:'react',color:'61DAFB',group:'Mobile Development'},
@@ -110,7 +110,7 @@ function TechLogo({item}) {
   const handleLogoError = () => {
     if (!fallbackUsed && (item.fallback || item.slug==='css3')) {
       setFallbackUsed(true)
-      setLogoSrc(item.fallback || 'https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/css3.svg')
+      setLogoSrc(item.fallback || 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg')
     }
   }
   return <div className="tech-logo" title={item.name}>
