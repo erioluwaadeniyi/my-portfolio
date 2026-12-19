@@ -31,6 +31,23 @@ const projects = [
     role:'Product direction, application development and backend integration.'
   },
   {
+    slug:'agric-app', name:'Agric App', type:'AGRICULTURE · MOBILE APPLICATION',
+    description:'A mobile application in the agriculture space, built with React Native and supported by a Node.js and Express.js backend with MongoDB for data storage.',
+    status:'Mobile app', stack:['React Native','Node.js','Express.js','MongoDB'],
+    live:'', repo:'https://github.com/erioluwaadeniyi/agric-mobile-app',
+    overview:'Agric App is a mobile application project focused on the agriculture domain. It brings a mobile-first experience together with a dedicated backend, creating a foundation for agriculture-related features and workflows.',
+    challenge:'Agriculture-related digital services need interfaces that are accessible on mobile devices and backend systems that can manage application data reliably. Agric App explores that mobile-and-backend structure.',
+    approach:'The application is developed with React Native for the mobile experience. The backend stack uses Node.js and Express.js to provide server-side application logic, while MongoDB is used as the database.',
+    capabilities:[
+      'A cross-platform mobile application experience built with React Native.',
+      'A Node.js and Express.js backend for server-side functionality.',
+      'MongoDB as the data persistence layer.',
+      'A modular foundation for building agriculture-focused application features.'
+    ],
+    implementation:'The mobile client is built with React Native. Server-side functionality is organised with Node.js and Express.js, with MongoDB handling data storage. The project source is available in the linked GitHub repository.',
+    role:'Mobile application and backend development using the listed technologies.'
+  },
+  {
     slug:'finbro', name:'FinBro', type:'PERSONAL FINANCE · WEB APP',
     description:'A personal finance dashboard concept that helps organise everyday money activity through a simple, accessible interface.',
     status:'Live', stack:['React','JavaScript','LocalStorage'],
@@ -66,6 +83,7 @@ const projects = [
 ]
 
 const repositories = [
+  ['Agric App','AGRICULTURE · MOBILE APP','An agriculture-focused mobile application built with React Native and a Node.js, Express.js and MongoDB backend.','https://github.com/erioluwaadeniyi/agric-mobile-app'],
   ['Cross-platform LLM Client','AI · MODEL INTEGRATION','A unified client exploring access to cloud APIs and local language models.','https://github.com/erioluwaadeniyi/cross-platform-llm-client'],
   ['DevFest Lagos Election Intelligence','AI · GOOGLE ADK','An exploration of an AI agent for election intelligence and information access.','https://github.com/erioluwaadeniyi/devfest-lagos-election-intelligence'],
   ['FluxResponse','DEVELOPER TOOL','A lightweight tool exploring simpler responsive styling workflows.','https://github.com/erioluwaadeniyi/FluxResponse'],
