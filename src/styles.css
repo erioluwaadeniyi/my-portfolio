@@ -86,3 +86,12 @@
   .project-links{align-items:center;justify-content:flex-start;column-gap:16px;row-gap:10px}
   .project-links>*{min-height:26px;align-self:center}
 }
+
+/* Homepage CTA layout: consistent button geometry and spacing */
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.hero-actions .button-primary,.hero-actions .button-outline{min-height:54px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 20px;margin:0;border-radius:10px;line-height:1;white-space:nowrap}
+.hero-actions .button-primary{border:1px solid var(--lime)}
+.hero-actions .button-outline{border:1px solid #625b6b;color:var(--lime);background:transparent}
+.hero-actions .button-primary:hover,.hero-actions .button-outline:hover{transform:translateY(-2px);transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.hero-actions .text-link{min-height:54px;display:inline-flex;align-items:center;padding:0 6px;white-space:nowrap}
+@media(max-width:600px){.hero-actions{gap:10px}.hero-actions .button-primary,.hero-actions .button-outline{min-height:50px;padding:0 14px;font-size:11px}.hero-actions .text-link{min-height:44px;padding:0 2px}}
