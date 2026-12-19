@@ -76,27 +76,27 @@ const repositories = [
 const technologies = [
   {name:'JavaScript',slug:'javascript',color:'F7DF1E',group:'Languages'},
   {name:'Python',slug:'python',color:'3776AB',group:'Languages'},
-  {name:'PHP',slug:'php',color:'777BB4',group:'Languages'},
+  {name:'PHP',slug:'php',color:'777BB4',group:'Languages',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg'},
   {name:'HTML5',slug:'html5',color:'E34F26',group:'Frontend & Styling'},
-  {name:'CSS3',slug:'css3',color:'1572B6',group:'Frontend & Styling'},
+  {name:'CSS3',slug:'css3',color:'1572B6',group:'Frontend & Styling',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg'},
   {name:'React',slug:'react',color:'61DAFB',group:'Frontend & Styling'},
-  {name:'Bootstrap',slug:'bootstrap',color:'7952B3',group:'Frontend & Styling'},
+  {name:'Bootstrap',slug:'bootstrap',color:'7952B3',group:'Frontend & Styling',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg'},
   {name:'React Native',slug:'react',color:'61DAFB',group:'Mobile Development'},
   {name:'Expo',slug:'expo',color:'FFFFFF',group:'Mobile Development'},
   {name:'Node.js',slug:'nodedotjs',color:'5FA04E',group:'Backend Development'},
   {name:'Express.js',slug:'express',color:'FFFFFF',group:'Backend Development'},
-  {name:'MySQL',slug:'mysql',color:'4479A1',group:'Databases'},
-  {name:'SQLite',slug:'sqlite',color:'003B57',group:'Databases'},
+  {name:'MySQL',slug:'mysql',color:'4479A1',group:'Databases',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg'},
+  {name:'SQLite',slug:'sqlite',color:'003B57',group:'Databases',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg'},
   {name:'MongoDB',slug:'mongodb',color:'47A248',group:'Databases'},
   {name:'Supabase',slug:'supabase',color:'3FCF8E',group:'Databases'},
-  {name:'Pandas',slug:'pandas',color:'150458',group:'Data & AI'},
+  {name:'Pandas',slug:'pandas',color:'150458',group:'Data & AI',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg'},
   {name:'Hugging Face',slug:'huggingface',color:'FFD21E',group:'Data & AI'},
   {name:'Google Colab',slug:'googlecolab',color:'F9AB00',group:'Data & AI'},
-  {name:'Figma',slug:'figma',color:'F24E1E',group:'Design & Productivity'},
+  {name:'Figma',slug:'figma',color:'F24E1E',group:'Design & Productivity',logo:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg'},
   {name:'VS Code',slug:'visualstudiocode',color:'007ACC',group:'Design & Productivity'},
   {name:'Git',slug:'git',color:'F05032',group:'Design & Productivity'},
   {name:'GitHub',slug:'github',color:'FFFFFF',group:'Design & Productivity'},
-  {name:'Meta Ads Manager',slug:'meta',color:'0866FF',group:'Advertising & Analytics'}
+  {name:'Meta Ads Manager',slug:'meta',color:'0866FF',group:'Advertising & Analytics',fallback:'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg'}
 ]
 
 const navItems = [
@@ -105,8 +105,16 @@ const navItems = [
 ]
 
 function TechLogo({item}) {
+  const [logoSrc,setLogoSrc] = useState(item.logo || `https://cdn.simpleicons.org/${item.slug}/${item.color}`)
+  const [fallbackUsed,setFallbackUsed] = useState(false)
+  const handleLogoError = () => {
+    if (!fallbackUsed && item.fallback) {
+      setFallbackUsed(true)
+      setLogoSrc(item.fallback)
+    }
+  }
   return <div className="tech-logo" title={item.name}>
-    <img src={`https://cdn.simpleicons.org/${item.slug}/${item.color}`} alt={`${item.name} logo`} loading="lazy"/>
+    <img src={logoSrc} alt={`${item.name} official logo`} loading="lazy" onError={handleLogoError}/>
     <span>{item.name}</span>
   </div>
 }
