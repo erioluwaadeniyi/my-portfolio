@@ -56,3 +56,23 @@
 @media(max-width:1050px){.header-inner{width:calc(100% - 44px)}.main-nav{gap:10px}.main-nav>a{font-size:9px}.home-hero{gap:32px}}
 @media(max-width:850px){.wrap{width:calc(100% - 48px)}.site-header,.header-inner{height:76px}.header-inner{width:calc(100% - 48px)}.mobile-toggle{display:grid;place-items:center}.main-nav{display:none;position:absolute;top:75px;left:0;right:0;background:#111018;border-bottom:1px solid var(--line);padding:20px 24px;flex-direction:column;align-items:stretch;gap:0}.main-nav.is-open{display:flex}.main-nav>a{font-size:12px;padding:13px 2px;border-bottom:1px solid #292431}.main-nav .nav-contact{justify-content:center;margin-top:12px}.home-hero{grid-template-columns:1fr;gap:50px;padding-top:70px}.portrait-side{justify-self:start}.home-stack-inner{grid-template-columns:1fr;gap:35px}.home-research{grid-template-columns:1fr;gap:20px}.about-layout{grid-template-columns:1fr 1.2fr;gap:30px}.stack-group{grid-template-columns:1fr;gap:15px}.home-contact{align-items:flex-start;flex-direction:column}.site-footer{flex-wrap:wrap;padding:23px 0}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}.header-inner{width:calc(100% - 36px)}.hero-copy h1{font-size:clamp(56px,14vw,78px)}.hero-lede{font-size:12px}.hero-actions{flex-wrap:wrap;gap:16px}.portrait{height:355px}.home-strip{flex-wrap:wrap}.home-strip p{order:3;width:100%;margin:0;font-size:10px}.section{padding-top:70px;padding-bottom:70px}.section-head{align-items:flex-start;flex-direction:column;gap:15px}.project-row{grid-template-columns:25px 1fr;gap:12px}.project-links{grid-column:2;align-items:flex-start;flex-direction:row;flex-wrap:wrap;margin-top:8px}.logo-cloud,.stack-logos{grid-template-columns:repeat(3,1fr)}.home-contact h2{font-size:56px}.page-intro{padding-top:65px;padding-bottom:40px;margin-bottom:32px}.page-intro h1{font-size:clamp(50px,13vw,68px)}.page-intro>p{font-size:12px}.about-layout{grid-template-columns:1fr;gap:28px}.about-portrait{max-height:410px}.facts-grid{gap:16px}.interest-cards,.repo-grid,.contact-grid{grid-template-columns:1fr}.interest-cards article{min-height:135px}.stack-logos{grid-template-columns:repeat(3,1fr)}.timeline article{grid-template-columns:42px 1fr;gap:14px}.timeline h2{font-size:21px}.contact-card{min-height:155px;padding:18px;grid-template-columns:24px 1fr 16px}.site-footer{gap:13px}.site-footer>span:nth-child(2){display:none}}
+
+/* Expanded project case-study pages */
+.back-link{display:inline-flex;align-items:center;gap:9px;color:#b8b1c2;font-size:11px;margin:35px 0 0}.back-link:hover{color:var(--lime)}
+.project-detail-page .page-intro{padding-top:35px}
+.project-detail-meta{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 0 35px;border-bottom:1px solid var(--line)}
+.project-detail-meta .project-tags{margin:0}
+.detail-content{max-width:900px;margin:0 auto}
+.detail-content>section{padding:42px 0;border-bottom:1px solid var(--line)}
+.detail-content h2{font-size:clamp(25px,3.4vw,38px);letter-spacing:-1.5px;margin:14px 0 16px}
+.detail-content p{max-width:780px;color:var(--muted);font-size:12px;line-height:2;margin:0}
+.detail-two-col{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.capability-list{display:grid;gap:0;margin-top:20px}
+.capability-list>div{display:flex;align-items:flex-start;gap:13px;padding:15px 0;border-top:1px solid #2b2733;color:#d2cdd9;font-size:11px;line-height:1.8}
+.capability-list svg{width:17px;height:17px;color:var(--lime);flex-shrink:0;margin-top:1px}
+.detail-implementation .project-tags{margin-top:22px}
+.detail-actions{display:flex;flex-wrap:wrap;gap:13px;margin:35px 0 80px}
+.detail-actions .button-outline{margin:0}
+.next-projects{border-top:1px solid var(--line);padding-top:35px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.next-projects h2{font-size:clamp(30px,4vw,45px);letter-spacing:-2px;margin:12px 0 0}
+@media(max-width:650px){.project-detail-meta{align-items:flex-start;flex-direction:column}.detail-two-col{grid-template-columns:1fr;gap:35px}.detail-content>section{padding:32px 0}.next-projects{align-items:flex-start;flex-direction:column}.detail-actions{margin-bottom:55px}}
