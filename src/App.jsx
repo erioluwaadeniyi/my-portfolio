@@ -8,7 +8,7 @@ import {
   Target, Workflow, CheckCircle2
 } from 'lucide-react'
 
-const waNumber = ''
+const waNumber = '2347059101642'
 const waMessage = "Hello Erioluwa, I came across your portfolio and would like to discuss a project or opportunity with you. Please let me know when you're available. Thank you."
 const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`
 
