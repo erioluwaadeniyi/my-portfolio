@@ -8,7 +8,7 @@ import {
   Globe2, Terminal, GitBranch, Lightbulb, ChevronRight
 } from 'lucide-react'
 
-const waNumber = '2348149946460'
+const waNumber = ''
 const waMessage = "Hello Erioluwa, I came across your portfolio and would like to discuss a project or opportunity with you. Please let me know when you're available. Thank you."
 const whatsappUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`
 
