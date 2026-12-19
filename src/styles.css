@@ -76,3 +76,13 @@
 .next-projects{border-top:1px solid var(--line);padding-top:35px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
 .next-projects h2{font-size:clamp(30px,4vw,45px);letter-spacing:-2px;margin:12px 0 0}
 @media(max-width:650px){.project-detail-meta{align-items:flex-start;flex-direction:column}.detail-two-col{grid-template-columns:1fr;gap:35px}.detail-content>section{padding:32px 0}.next-projects{align-items:flex-start;flex-direction:column}.detail-actions{margin-bottom:55px}}
+
+/* Align project status and action links consistently on every viewport */
+.project-links{align-items:center}
+.project-links>*{display:inline-flex;align-items:center;justify-content:center;min-height:24px;line-height:1;white-space:nowrap}
+.project-links .status{gap:8px}
+.project-links>a{gap:7px;line-height:1}
+@media(max-width:600px){
+  .project-links{align-items:center;justify-content:flex-start;column-gap:16px;row-gap:10px}
+  .project-links>*{min-height:26px;align-self:center}
+}
