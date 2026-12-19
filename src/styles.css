@@ -22,3 +22,16 @@
 .all-repos-link{display:flex;align-items:center;gap:8px;font-size:10px}
 @media(max-width:800px){.repository-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:500px){.repository-grid{grid-template-columns:1fr}.repository-card{min-height:190px}.nameplate-mark{width:35px;height:35px}.nameplate-name{font-size:7px;letter-spacing:1.6px}.all-repos-link{margin-top:4px}}
+
+
+/* Wordmark-only identity: distinctive display typography, no badge or monogram */
+.nameplate{display:inline-flex;align-items:center;min-width:max-content;color:#f4f0f7}
+.nameplate-name{display:inline-flex;align-items:baseline;gap:7px;font-family:'Bodoni Moda',Georgia,serif;font-size:clamp(19px,2vw,25px);font-weight:800;font-style:italic;letter-spacing:-1.25px;line-height:1;text-transform:lowercase;white-space:nowrap}
+.nameplate-name strong{font:inherit}
+.nameplate-name span{color:var(--lime);font-weight:600}
+.nameplate:hover .nameplate-name{letter-spacing:-.8px}
+.nameplate-footer .nameplate-name{font-size:20px}
+.hero h1{font-weight:800;letter-spacing:-.075em}
+.section-heading h2,.about h2,.skills-intro h2{font-weight:800;letter-spacing:-.065em}
+.project h3,.research-panel h2,.contact h2{font-weight:800}
+@media(max-width:500px){.nameplate-name{font-size:20px;gap:5px}}
