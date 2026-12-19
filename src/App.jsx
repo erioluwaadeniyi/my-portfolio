@@ -55,8 +55,7 @@ const interests = [
 function Nameplate({ footer = false }) {
   return (
     <a className={footer ? 'nameplate nameplate-footer' : 'nameplate'} href="#home" aria-label="Erioluwa Adeniyi — home">
-      <span className="nameplate-mark">EA<span>↗</span></span>
-      <span className="nameplate-name"><strong>ERIOLUWA</strong><strong>ADENIYI</strong></span>
+      <span className="nameplate-name">ERIOLUWA <span>ADENIYI</span></span>
     </a>
   )
 }
@@ -82,7 +81,7 @@ function App() {
           <div className="hero-copy">
             <div className="eyebrow"><i /> SOFTWARE ENGINEER <span>·</span> AI RESEARCHER</div>
             <h1>Ideas into<br /><em>useful</em> technology<span className="lime">.</span></h1>
-            <p className="hero-lede">I'm Erioluwa Adeniyi — a software engineering student, technology builder, and AI researcher interested in creating practical digital products and exploring what technology makes possible.</p>
+            <p className="hero-lede">I'm Erioluwa Adeniyi — a software engineer, technology builder, and AI researcher interested in creating practical digital products and exploring what technology makes possible.</p>
             <div className="hero-buttons">
               <a className="primary-button" href="#projects">Explore my work <ArrowDownRight size={17} /></a>
               <a className="plain-link" href="#contact">Get in touch <ArrowUpRight size={16} /></a>
@@ -105,7 +104,7 @@ function App() {
           <div className="about-grid">
             <div><p className="micro-label">A LITTLE CONTEXT</p><h2>Technology is how I turn curiosity into something real.</h2></div>
             <div className="about-copy">
-              <p>I'm a Software Engineering student and technology builder interested in creating useful digital products, exploring artificial intelligence through research, and solving real-world problems with technology.</p>
+              <p>I'm a software engineer and technology builder interested in creating useful digital products, exploring artificial intelligence through research, and solving real-world problems with technology.</p>
               <p>I enjoy taking an idea from an early concept and turning it into something people can actually interact with. My interests span software development, product building, backend systems, mobile applications, and AI research.</p>
               <div className="profile-facts">
                 <div><span>FIELD</span><strong>Software Engineering</strong></div>
@@ -162,7 +161,7 @@ function App() {
         <section className="experience section wrap">
           <div className="section-kicker">07 <span>/ EXPERIENCE & LEARNING</span></div>
           <div className="experience-row"><div><p className="micro-label">PROFESSIONAL EXPERIENCE</p><h3>Meta Ads Manager</h3><p className="experience-place">Pronext Manpower</p></div><div className="experience-detail"><span>2026 — PRESENT</span><p>Working with digital advertising campaigns, performance monitoring, and audience engagement. Bringing a data-aware approach to campaign decisions.</p></div></div>
-          <div className="experience-row"><div><p className="micro-label">EDUCATION</p><h3>Software Engineering</h3><p className="experience-place">Global Tech Institute</p></div><div className="experience-detail"><span>2025 — 2027</span><p>Developing practical software engineering foundations through technical learning and hands-on projects.</p></div></div>
+          <div className="experience-row"><div><p className="micro-label">EDUCATION</p><h3>Diploma in Software Engineering</h3><p className="experience-place">Software Engineering</p></div><div className="experience-detail"><span>EDUCATION</span><p>Formal training in software engineering, supported by practical development and independent product building.</p></div></div>
         </section>
 
         <section className="contact section wrap" id="contact">
