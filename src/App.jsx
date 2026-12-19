@@ -1,11 +1,10 @@
 import { useState } from 'react'
+import portraitUrl from '../profile.jpeg'
 import {
   ArrowDown, ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, Menu, X,
   Code2, BrainCircuit, Database, Smartphone, Music2, BookOpen, Trophy,
   MapPin, Sparkles, ExternalLink
 } from 'lucide-react'
-
-const portraitUrl = 'https://raw.githubusercontent.com/erioluwaadeniyi/my-portfolio/main/profile.jpeg'
 
 const projects = [
   {
@@ -93,12 +92,7 @@ function App() {
           <div className="portrait-column">
             <div className="portrait-frame">
               <div className="portrait-outline" />
-              <img
-                src={portraitUrl}
-                alt="Portrait of Erioluwa Adeniyi"
-                className="portrait"
-                onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = 'https://avatars.githubusercontent.com/u/298329838?v=4' }}
-              />
+              <img src={portraitUrl} alt="Portrait of Erioluwa Adeniyi" className="portrait" />
               <div className="portrait-label"><span>EA / 001</span><span>BUILDING & LEARNING</span></div>
             </div>
             <div className="portrait-caption"><span>Curious by nature.</span><span>Builder by practice.</span></div>
